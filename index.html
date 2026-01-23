@@ -37,7 +37,7 @@ function loadTabsFromLocalStorage() {
             tab.name = tabInfo.name;
 
             if (index === 0) {
-                tab.content = `print('discord.gg/getcravex')`;
+                tab.content = `print('--- SW Experimental')`;
             } else {
                 tab.content = tabInfo.content;
             }
@@ -55,7 +55,7 @@ function loadTabsFromLocalStorage() {
 function createFirstTab() {
     const firstTab = new Tab();
     firstTab.name = "tab1.lua";
-    firstTab.content = `print('discord.gg/getcravex')`;
+    firstTab.content = `print('--- SW Experimental')`;
     tabs.push(firstTab);
     document.getElementById("tab-bar").appendChild(firstTab.element);
     firstTab.activate();
@@ -69,7 +69,7 @@ function setSaveTabsEnabled(value) {
 
       class Tab {
           constructor() {
-              this.id = `tab-${Date.now()}`, this.name = `script_${tabs.length+1}.lua`, this.content = "print('discord.gg/getcravex')", this.element = this.createTabElement()
+              this.id = `tab-${Date.now()}`, this.name = `script_${tabs.length+1}.lua`, this.content = "print('--- SW Experimental')", this.element = this.createTabElement()
           }
           createTabElement() {
               const e = document.createElement("div");
@@ -733,7 +733,7 @@ function createNewTab() {
               triggerCharacters: [".", ":", "(", '"', "'", " ", "\t", ",", "{", "[", "="]
           }), editor = monaco.editor.create(document.getElementById("container"), {
 
-              value: "print('discord.gg/getcravex')",
+              value: "print('--- SW Experimental')",
               language: "lua",
               theme: "cravex-theme",
               fontSize: 14,
